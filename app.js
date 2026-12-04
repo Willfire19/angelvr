@@ -59,6 +59,12 @@ app.get('/joshua-angeley/standard-resume', function( req, resp) {
 
 });
 
+app.get('/joshua-angeley/standard-resume-v2', function( req, resp) {
+
+	resp.render('pages/joshua-angeley-standard-v2');
+
+});
+
 app.get('/joshua-angeley/two-pager-vr-resume', function( req, resp) {
 
 	resp.render('pages/joshua-angeley-two-pager-vr');
